@@ -337,8 +337,8 @@ SSED-ESE-Set-A/
 
 ## 13. Repository and Submission Links
 
-- **GitHub Repository:** [Add your fork repository URL]
-- **Pull Request:** [Add your Pull Request URL]
+- GitHub Repository: AnekaS16/SSED-ESE-Set-A
+- Pull Request: PR #216 – Online Bookstore Deployment
 
 ---
 
