@@ -337,8 +337,8 @@ SSED-ESE-Set-A/
 
 ## 13. Repository and Submission Links
 
-- GitHub Repository: AnekaS16/SSED-ESE-Set-A
-- Pull Request: PR #216 – Online Bookstore Deployment
+- **GitHub Repository:** [AnekaS16/SSED-ESE-Set-A](https://github.com/AnekaS16/SSED-ESE-Set-A)
+- **Pull Request:** [PR #216 – Online Bookstore Deployment](https://github.com/atindeRR/SSED-ESE-Set-A/pull/216)
 
 ---
 
